@@ -1,0 +1,14 @@
+version: v1
+
+components:
+- name: herdr
+  docker:
+    file: Dockerfile
+    platform:
+    - arch: amd64
+    - arch: arm64
+  user: "1000:1000"
+  storage:
+  - name: home
+    path: /home/herdr
+    size: 20Gi
