@@ -100,7 +100,7 @@ hc run --bg --on pergola-dev --cwd /home/herdr/<repo> --name task claude
 hc read pergola-dev/task --lines 50
 hc attach pergola-dev/task
 ```
-The terminals keep running when you close your laptop or remove the machine from your local `hc`.
+The terminals keep running when you close your laptop or remove the machine from your local `hc`. A restart of the component or a new Release ends them. Your files in `/home/herdr` stay.
 
 You can `bash` into your environment:
 ```sh
