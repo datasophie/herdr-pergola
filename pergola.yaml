@@ -11,4 +11,4 @@ components:
   storage:
   - name: home
     path: /home/herdr
-    size: 20Gi
+    size: 8Gi
